@@ -217,8 +217,8 @@ jaidhassan7200@gmail.com
 
 ## Author
 
-**M.R. Amit Hasan**  
-**2320405**  
+**Jaid Hassan**  
+**2320375**  
 *Department of CSE*  
 *University of Brahmanbaria*  
 **Year:** 2026
