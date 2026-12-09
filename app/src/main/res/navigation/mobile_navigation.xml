@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/loginFragment">
+    <fragment android:id="@+id/loginFragment" android:name="com.travelstories.app.ui.LoginFragment" android:label="Sign in">
+        <action android:id="@+id/action_loginFragment_to_registerFragment" app:destination="@id/registerFragment" />
+    </fragment>
+    <fragment android:id="@+id/registerFragment" android:name="com.travelstories.app.ui.RegisterFragment" android:label="Create account" />
+    <fragment android:id="@+id/feedFragment" android:name="com.travelstories.app.ui.FeedFragment" android:label="Postcard atlas" />
+    <fragment android:id="@+id/createStoryFragment" android:name="com.travelstories.app.ui.CreateStoryFragment" android:label="Send a postcard" />
+    <fragment android:id="@+id/myStoriesFragment" android:name="com.travelstories.app.ui.MyStoriesFragment" android:label="My atlas" />
+    <fragment android:id="@+id/changePasswordFragment" android:name="com.travelstories.app.ui.ChangePasswordFragment" android:label="Atlas security" />
+</navigation>

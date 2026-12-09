@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="atlas_navy">#263455</color>
+    <color name="atlas_navy_dark">#18223C</color>
+    <color name="atlas_copper">#E67848</color>
+    <color name="atlas_seaglass">#86CFC7</color>
+    <color name="atlas_sand">#F6E4C9</color>
+    <color name="atlas_paper">#FFF9EE</color>
+    <color name="atlas_surface">#FFFEFA</color>
+    <color name="atlas_ink">#2A3240</color>
+    <color name="atlas_muted">#6D737B</color>
+    <color name="atlas_line">#E8D8C0</color>
+    <color name="atlas_stamp">#EAF4F1</color>
+    <color name="atlas_error">#A3343B</color>
+    <color name="atlas_on_dark">#FFFFFF</color>
+</resources>

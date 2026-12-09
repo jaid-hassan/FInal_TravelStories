@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TravelStories" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/atlas_navy</item>
+        <item name="colorSecondary">@color/atlas_copper</item>
+        <item name="colorTertiary">@color/atlas_seaglass</item>
+        <item name="android:colorAccent">@color/atlas_copper</item>
+        <item name="android:windowBackground">@color/atlas_paper</item>
+        <item name="android:navigationBarColor">@color/atlas_paper</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
