@@ -212,7 +212,7 @@ This is a student project. Improvements and suggestions are welcome. Before addi
 ## Contact
 
 ```text
-amithasanmr@gmail.com
+jaidhassan7200@gmail.com
 ```
 
 ## Author
