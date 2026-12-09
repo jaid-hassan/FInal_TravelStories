@@ -194,7 +194,7 @@ TravelStories/
 └── build.gradle.kts
 ```
 
-## Testing Checklist
+## Testing Checklist ....
 
 - [ ] Invalid email, missing password, mismatched password, and duplicate username show clear feedback.
 - [ ] A remembered signed-in user opens directly on the Story Feed after restarting the app.
